@@ -1,10 +1,7 @@
 const {Schema} = require("mongoose");
 
 const HoldingSchema = new Schema({
-    name: {
-        type: String,
-        required: true
-    },
+    name: String,
     qty: Number,
     avg: Number,
     price: Number,
